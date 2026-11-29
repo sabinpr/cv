@@ -1,0 +1,463 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CV_Sabin_Prajapati_Frontend_Developer</title>
+    <style>
+      :root {
+        --primary-color: #1a3a5a;
+        --secondary-color: #444;
+        --accent-color: #f8f9fa;
+        --text-color: #2c3e50;
+        --border-color: #d1d1d1;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Segoe UI", SegoeUI, Roboto, Helvetica, Arial, sans-serif;
+        line-height: 1.6;
+        color: var(--text-color);
+        background-color: #ffffff;
+        padding: 0;
+      }
+
+      .container {
+        width: 100%;
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 40px;
+        background: white;
+      }
+
+      header {
+        border-bottom: 3px solid var(--primary-color);
+        padding-bottom: 20px;
+        margin-bottom: 25px;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+      }
+
+      .header-left h1 {
+        font-size: 32pt;
+        color: var(--primary-color);
+        text-transform: uppercase;
+        line-height: 1;
+      }
+
+      .header-left p {
+        font-size: 13pt;
+        color: var(--secondary-color);
+        font-weight: 600;
+        margin-top: 10px;
+      }
+
+      .contact-info {
+        text-align: right;
+        font-size: 10pt;
+      }
+
+      .contact-info a {
+        color: var(--text-color);
+        text-decoration: none;
+      }
+
+      section {
+        margin-bottom: 30px;
+      }
+
+      h2 {
+        font-size: 14pt;
+        background-color: var(--accent-color);
+        color: var(--primary-color);
+        padding: 8px 15px;
+        text-transform: uppercase;
+        margin-bottom: 15px;
+        border-left: 6px solid var(--primary-color);
+        width: 100%;
+      }
+
+      .cv-row {
+        display: grid;
+        grid-template-columns: 200px 1fr;
+        margin-bottom: 18px;
+        gap: 20px;
+      }
+
+      .cv-date {
+        font-weight: bold;
+        font-size: 10.5pt;
+        color: var(--primary-color);
+      }
+
+      .cv-content h3 {
+        font-size: 12pt;
+        color: #000;
+        margin-bottom: 4px;
+      }
+
+      .institution {
+        font-style: italic;
+        font-size: 10.5pt;
+        color: #555;
+        margin-bottom: 8px;
+        display: block;
+      }
+
+      .cv-content p,
+      .cv-content li {
+        font-size: 10.5pt;
+        text-align: justify;
+      }
+
+      .cv-content ul {
+        margin-top: 8px;
+        padding-left: 20px;
+      }
+
+      .cv-content li {
+        margin-bottom: 5px;
+      }
+
+      .cert-link {
+        display: inline-block;
+        margin-top: 10px;
+        font-size: 9.5pt;
+        color: var(--primary-color);
+        text-decoration: none;
+        font-weight: 600;
+        border: 1px solid var(--primary-color);
+        padding: 2px 10px;
+        border-radius: 4px;
+      }
+
+      .cert-link:hover {
+        background-color: var(--primary-color);
+        color: white;
+      }
+
+      .personal-data {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px 40px;
+        font-size: 10.5pt;
+        padding: 0 15px;
+      }
+
+      .data-item {
+        display: flex;
+        border-bottom: 1px solid #eee;
+        padding: 5px 0;
+      }
+
+      .data-label {
+        font-weight: bold;
+        width: 140px;
+        color: var(--secondary-color);
+      }
+
+      .skills-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+        padding: 0 15px;
+      }
+
+      .skill-item {
+        font-size: 10.5pt;
+        border-bottom: 1px solid #f0f0f0;
+        padding-bottom: 5px;
+      }
+
+      .skill-item strong {
+        color: var(--primary-color);
+      }
+
+      .declaration {
+        margin-top: 50px;
+        font-size: 10pt;
+        font-style: italic;
+        border-top: 1px solid #eee;
+        padding-top: 10px;
+      }
+
+      .signature-area {
+        margin-top: 40px;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+      }
+
+      .sign-box {
+        text-align: center;
+      }
+
+      .sign-line {
+        border-top: 1px solid #000;
+        margin-top: 10px;
+        padding-top: 5px;
+        min-width: 220px;
+        font-weight: bold;
+      }
+
+      @media print {
+        body {
+          padding: 0;
+        }
+        .container {
+          padding: 0;
+          width: 100%;
+        }
+        @page {
+          size: A4;
+          margin: 1.5cm;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <div class="header-left">
+          <h1>Sabin Prajapati</h1>
+          <p>Frontend Developer | React & Python-Django</p>
+        </div>
+        <div class="contact-info">
+          Bhaktapur, Nepal<br />
+          <a href="tel:+9779766919673">+977 9766919673</a><br />
+          <a href="mailto:sabinprajapati.it@gmail.com"
+            >sabinprajapati.it@gmail.com</a
+          ><br />
+          <a href="https://www.sabinprajapati7.com.np">sabinprajapati7.com.np</a
+          ><br />
+          <a href="https://github.com/sabinpr">github.com/sabinpr</a>
+        </div>
+      </header>
+
+      <section>
+        <h2>Personal Data</h2>
+        <div class="personal-data">
+          <div class="data-item">
+            <span class="data-label">Date of Birth:</span> 08 April 1998
+          </div>
+          <div class="data-item">
+            <span class="data-label">Nationality:</span> Nepali
+          </div>
+          <div class="data-item">
+            <span class="data-label">Residence:</span> Bhaktapur, Nepal
+          </div>
+          <div class="data-item">
+            <span class="data-label">Marital Status:</span> Single
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Professional Experience</h2>
+        <div class="cv-row">
+          <div class="cv-date">04/2024 – Present</div>
+          <div class="cv-content">
+            <h3>Frontend Development Trainee</h3>
+            <span class="institution">FnClick Pvt. Ltd., Nepal</span>
+            <ul>
+              <li>
+                Developing modular UI components using React.js and Tailwind
+                CSS.
+              </li>
+              <li>
+                Collaborating with cross-functional teams to integrate RESTful
+                APIs.
+              </li>
+              <li>
+                Ensuring responsive design and cross-browser performance
+                optimization.
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="cv-row">
+          <div class="cv-date">05/2023 – 11/2023</div>
+          <div class="cv-content">
+            <h3>Django Developer Intern</h3>
+            <span class="institution"
+              >Mindrisers Institute of Technology, Nepal</span
+            >
+            <ul>
+              <li>
+                Built and optimized RESTful APIs using Django REST Framework.
+              </li>
+              <li>
+                Managed PostgreSQL database schemas and implemented JWT
+                authentication.
+              </li>
+              <li>
+                Collaborated on backend architecture for scalable web
+                applications.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Training & Certifications</h2>
+        <div class="cv-row">
+          <div class="cv-date">01/2023 – 04/2023</div>
+          <div class="cv-content">
+            <h3>Python with Django Framework Training</h3>
+            <span class="institution"
+              >Mindrisers Institute of Technology, Nepal</span
+            >
+            <p>
+              Comprehensive professional training focused on backend development
+              and the Python ecosystem.
+            </p>
+            <ul>
+              <li>
+                <strong>Core Python:</strong> Mastery of OOP concepts, data
+                structures, and functional programming.
+              </li>
+              <li>
+                <strong>Django Framework:</strong> In-depth knowledge of MVT
+                architecture, ORM, and Middleware.
+              </li>
+              <li>
+                <strong>Web Services:</strong> Building secure APIs with Django
+                REST Framework (DRF).
+              </li>
+              <li>
+                <strong>Project:</strong> Developed a fully functional
+                E-commerce backend with payment gateway logic.
+              </li>
+            </ul>
+            <!-- Replace # with your actual link -->
+            <a
+              href="https://your-certificate-link-here.com"
+              class="cert-link"
+              target="_blank"
+              >🔗 View Certificate</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Academic Background</h2>
+        <div class="cv-row">
+          <div class="cv-date">2017 – 2021</div>
+          <div class="cv-content">
+            <h3>B.Sc. in Computer Science & IT (CSIT)</h3>
+            <span class="institution"
+              >Tribhuvan University, Nepal | Aggregate: 64.5%</span
+            >
+            <p>
+              Specialized in Software Engineering, Data Structures, and Database
+              Management.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Key Projects</h2>
+        <div class="cv-row">
+          <div class="cv-date">2024</div>
+          <div class="cv-content">
+            <h3>Everest Equity Club Platform</h3>
+            <p>
+              <strong>Stack:</strong> React, Django REST Framework, PostgreSQL,
+              Celery
+            </p>
+            <ul>
+              <li>
+                End-to-end development of an investment management platform
+                featuring automated reminders and financial tracking.
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="cv-row">
+          <div class="cv-date">2023 – 2024</div>
+          <div class="cv-content">
+            <h3>Responsive Web Solutions</h3>
+            <span class="institution"
+              >Portfolio:
+              <a href="https://form-rite.vercel.app"
+                >form-rite.vercel.app</a
+              ></span
+            >
+            <ul>
+              <li>
+                Delivered multiple responsive landing pages and interactive web
+                forms using modern Frontend stacks.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Technical Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-item">
+            <strong>Frontend:</strong> React.js, JavaScript (ES6+), HTML5, CSS3,
+            Tailwind
+          </div>
+          <div class="skill-item">
+            <strong>Backend:</strong> Python, Django, Django REST Framework
+          </div>
+          <div class="skill-item">
+            <strong>Databases:</strong> PostgreSQL, MySQL, SQLite
+          </div>
+          <div class="skill-item">
+            <strong>Tools:</strong> Git, GitHub, Postman, Docker (Basic), VS
+            Code
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Languages</h2>
+        <div class="cv-row">
+          <div class="cv-date">English</div>
+          <div class="cv-content">
+            <strong>IELTS Academic: 8.0</strong> (Professional Proficiency)
+          </div>
+        </div>
+        <div class="cv-row" style="margin-top: -10px">
+          <div class="cv-date">Nepali</div>
+          <div class="cv-content">Native Proficiency</div>
+        </div>
+      </section>
+
+      <p class="declaration">
+        I hereby declare that the information provided in this CV is true and
+        accurate to the best of my knowledge.
+      </p>
+
+      <div class="signature-area">
+        <div>
+          <strong>Place:</strong> Bhaktapur, Nepal<br />
+          <strong>Date:</strong> <span id="current-date"></span>
+        </div>
+
+        <div class="sign-box">
+          <div style="height: 50px"></div>
+          <div class="sign-line">Sabin Prajapati</div>
+        </div>
+      </div>
+    </div>
+    <script>
+      document.getElementById("current-date").innerHTML =
+        new Date().toLocaleDateString("en-GB");
+    </script>
+  </body>
+</html>
